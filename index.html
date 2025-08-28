@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Modern Login Page | PHP Setup</title>
+    <style>
+        /* Logo Style */
+        .logo-container {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;   /* make round image */
+            margin: 0 auto 15px auto; /* center */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* little shadow */
+        }
+        .logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* keep proper ratio */
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="container">
+
+        <!-- Sign Up -->
+        <div class="form-container sign-up">
+            <form action="register.php" method="POST">
+                <h1>Create Account</h1>
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <!-- Forgot Password Link -->
+        <a href="forgot_password.php" style="margin-top:10px; display:block; color:#007bff;">Forgot Password?</a>
+
+        <!-- Sign In -->
+        <div class="form-container sign-in">
+            <form action="login.php" method="POST">
+                <h1>Sign In</h1>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Sign In</button>
+                <a href="forgot_password.php" style="margin-top:10px; display:block; color:#007bff;">Forgot Password?</a>
+
+            </form>
+        </div>
+
+        <!-- Toggle Panel -->
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Enter your personal details to use all of site features</p>
+                    <button class="hidden" id="login">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <!-- Logo only here -->
+                    <div class="logo-container">
+                        <img src="logo.jpg" alt="ShopSite Logo">
+                    </div>
+                    <h1>A.B</h1>
+                    <p>Register with your personal details to use all of site features</p>
+                    <button class="hidden" id="register">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
